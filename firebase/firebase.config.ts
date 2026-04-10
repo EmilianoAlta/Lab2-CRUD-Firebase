@@ -2,13 +2,13 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAMyTyhWDs5Zr-6xKLckJttdKpjZclFA2w",
-  authDomain: "crud-firebase-44a6d.firebaseapp.com",
-  projectId: "crud-firebase-44a6d",
-  storageBucket: "crud-firebase-44a6d.firebasestorage.app",
-  messagingSenderId: "107427138486",
-  appId: "1:107427138486:web:64c020dd76044d6de84f17",
-  measurementId: "G-QKCMLJBZ2Q"
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+  measurementId: process.env.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID,
 };
 
 // Initialize Firebase
